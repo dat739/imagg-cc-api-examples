@@ -1,0 +1,14 @@
+{
+  "Version": "17.0.0",
+  "Name": "imagg.cc",
+  "DestinationType": "ImageUploader",
+  "RequestMethod": "POST",
+  "RequestURL": "https://api.imagg.cc/v1/images",
+  "Headers": {
+    "Authorization": "Bearer YOUR_API_KEY"
+  },
+  "Body": "MultipartFormData",
+  "FileFormName": "image",
+  "URL": "{json:data.url}",
+  "ErrorMessage": "{json:error.message}"
+}
